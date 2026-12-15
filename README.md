@@ -20,7 +20,7 @@ Project consists of a simple PowerShell script that walks the user through "zero
 
 <p align="center">
 Launch the utility: <br/>
-<img src="https://imgur.com/a/W2p7xUd" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://abcoorg1000-my.sharepoint.com/:i:/r/personal/jasonthompson_abcotechnology_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjasonthompson%5Fabcotechnology%5Fedu%2FDocuments%2Fexample%2Epng&parent=%2Fpersonal%2Fjasonthompson%5Fabcotechnology%5Fedu%2FDocuments&share=cQqWT%5FpueD6BR4j3ZMftVZfYEgUDO3icBBfHwV7JmPE6aZOBJw" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Select the disk:  <br/>
