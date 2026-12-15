@@ -19,16 +19,14 @@ Project consists of a simple PowerShell script that walks the user through "zero
 <h2>Program walk-through:</h2>
 
 <p align="center">
-Launch the utility: <br/>
-<img src="https://abcoorg1000-my.sharepoint.com/my?id=%2Fpersonal%2Fjasonthompson%5Fabcotechnology%5Fedu%2FDocuments%2Fexample%2Epng&parent=%2Fpersonal%2Fjasonthompson%5Fabcotechnology%5Fedu%2FDocuments&share=cQqWT%5FpueD6BR4j3ZMftVZfYEgUDO3icBBfHwV7JmPE6aZOBJw&CID=856495ff%2D717f%2D49d5%2Da316%2Dd85395c338ae" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
+
 <br />
 Select the disk:  <br/>
-<img src="https://abcoorg1000-my.sharepoint.com/my?id=%2Fpersonal%2Fjasonthompson%5Fabcotechnology%5Fedu%2FDocuments%2Fexample%2Epng&parent=%2Fpersonal%2Fjasonthompson%5Fabcotechnology%5Fedu%2FDocuments&share=cQqWT%5FpueD6BR4j3ZMftVZfYEgUDO3icBBfHwV7JmPE6aZOBJw&CID=856495ff%2D717f%2D49d5%2Da316%2Dd85395c338ae" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://imgur.com/fZIJkeD.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Enter the number of passes: <br/>
-<img src="https://i.imgur.com/nCIbXbg.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://imgur.com/WYPnvoZ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Confirm your selection:  <br/>
@@ -36,7 +34,7 @@ Confirm your selection:  <br/>
 <br />
 <br />
 Wait for process to complete (may take some time):  <br/>
-<img src="https://i.imgur.com/JL945Ga.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://imgur.com/WYPnvoZ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Sanitization complete:  <br/>
